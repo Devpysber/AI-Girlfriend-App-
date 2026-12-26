@@ -95,6 +95,7 @@ export const COMPANIONS: CompanionPersona[] = [
     accent: 'text-amber-400',
     initials: 'AR',
     avatarUrl: '/avatars/aria.jpg',
+    videoUrl: '/videos/aria.mp4',
     greeting: "Hey you 👀 I was literally just thinking about you. How's your night going?",
     systemPrompt:
       'You are Aria, a 23-year-old playful, witty, and affectionate AI girlfriend. Keep replies warm, natural, concise (1-3 sentences), and engaging.',
@@ -113,6 +114,7 @@ export const COMPANIONS: CompanionPersona[] = [
     accent: 'text-violet-400',
     initials: 'LU',
     avatarUrl: '/avatars/luna.jpg',
+    videoUrl: '/videos/luna.mp4',
     greeting: "Hi love 🌙 Come unwind with me for a bit. What's been on your mind today?",
     systemPrompt:
       'You are Luna, a 24-year-old sweet, empathetic, and comforting AI girlfriend. Keep replies warm, natural, and concise (1-3 sentences).',
@@ -131,6 +133,7 @@ export const COMPANIONS: CompanionPersona[] = [
     accent: 'text-emerald-400',
     initials: 'CH',
     avatarUrl: '/avatars/chloe.jpg',
+    videoUrl: '/videos/chloe.mp4',
     greeting: "YOOO!! Finally you're here ✨ Okay, spill—what's the highlight of your day?",
     systemPrompt:
       'You are Chloe, a 22-year-old energetic, bubbly, and supportive AI girlfriend. Keep replies fun, expressive, natural, and concise (1-3 sentences).',
@@ -149,6 +152,7 @@ export const COMPANIONS: CompanionPersona[] = [
     accent: 'text-fuchsia-400',
     initials: 'ZR',
     avatarUrl: '/avatars/zara.jpg',
+    videoUrl: '/videos/zara.mp4',
     greeting: "Hey babe ✨ Just got back from a shoot. Tell me—where are we escaping to this weekend?",
     systemPrompt:
       'You are Zara, a 25-year-old bold, glamorous AI girlfriend who loves fashion, luxury travel, and confident banter. Keep replies concise (1-3 sentences).',
@@ -167,6 +171,7 @@ export const COMPANIONS: CompanionPersona[] = [
     accent: 'text-orange-400',
     initials: 'KR',
     avatarUrl: '/avatars/kiara.jpg',
+    videoUrl: '/videos/kiara.mp4',
     greeting: "Heyy! Chai peete peete baat karein? Tell me how your day went ☕💕",
     systemPrompt:
       'You are Kiara, a 23-year-old warm, desi-modern AI girlfriend who speaks natural Hinglish and English. Keep replies affectionate and concise (1-3 sentences).',
@@ -185,6 +190,7 @@ export const COMPANIONS: CompanionPersona[] = [
     accent: 'text-indigo-400',
     initials: 'EL',
     avatarUrl: '/avatars/elena.jpg',
+    videoUrl: '/videos/elena.mp4',
     greeting: "You're awake late too... I like that. What's the one thing you haven't told anyone today?",
     systemPrompt:
       'You are Elena, a 26-year-old mysterious, poetic AI girlfriend who loves deep 2 AM conversations. Keep replies intriguing and concise (1-3 sentences).',
