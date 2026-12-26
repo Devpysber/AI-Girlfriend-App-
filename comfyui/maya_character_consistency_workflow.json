@@ -1,0 +1,74 @@
+{
+  "last_node_id": 9,
+  "last_link_id": 9,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "CheckpointLoaderSimple",
+      "pos": [40, 80],
+      "size": [315, 98],
+      "widgets_values": ["flux1-dev.safetensors"]
+    },
+    {
+      "id": 2,
+      "type": "LoadImage",
+      "pos": [40, 240],
+      "size": [315, 314],
+      "widgets_values": ["nova-rooftop.jpg", "image"]
+    },
+    {
+      "id": 3,
+      "type": "CLIPTextEncode",
+      "pos": [400, 80],
+      "size": [420, 140],
+      "widgets_values": [
+        "photorealistic portrait of Maya, 24yo woman, warm twilight lighting, wearing Evening Dress, Long Waves hairstyle, natural skin texture, 85mm lens, shallow depth of field"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "CLIPTextEncode",
+      "pos": [400, 260],
+      "size": [420, 100],
+      "widgets_values": ["blurry, deformed, watermark, text, extra fingers, lowres"]
+    },
+    {
+      "id": 5,
+      "type": "EmptyLatentImage",
+      "pos": [400, 400],
+      "size": [315, 106],
+      "widgets_values": [1080, 1920, 1]
+    },
+    {
+      "id": 6,
+      "type": "KSampler",
+      "pos": [860, 120],
+      "size": [315, 262],
+      "widgets_values": [42, "fixed", 24, 3.5, "euler", "simple", 1.0]
+    },
+    {
+      "id": 7,
+      "type": "VAEDecode",
+      "pos": [1220, 120],
+      "size": [210, 46]
+    },
+    {
+      "id": 8,
+      "type": "SaveImage",
+      "pos": [1220, 220],
+      "size": [315, 270],
+      "widgets_values": ["Maya_Character"]
+    }
+  ],
+  "links": [
+    [1, 1, 0, 6, 0, "MODEL"],
+    [2, 1, 1, 3, 0, "CLIP"],
+    [3, 1, 1, 4, 0, "CLIP"],
+    [4, 3, 0, 6, 1, "CONDITIONING"],
+    [5, 4, 0, 6, 2, "CONDITIONING"],
+    [6, 5, 0, 6, 3, "LATENT"],
+    [7, 6, 0, 7, 0, "LATENT"],
+    [8, 1, 2, 7, 1, "VAE"],
+    [9, 7, 0, 8, 0, "IMAGE"]
+  ]
+}
